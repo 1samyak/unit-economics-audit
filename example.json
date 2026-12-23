@@ -1,0 +1,30 @@
+{
+  "cohorts": [
+    {
+      "name": "synthetic January cohort",
+      "acquired": 100,
+      "acquisition_spend_low": 3000,
+      "acquisition_spend_high": 5000,
+      "months": [
+        {
+          "month": 1,
+          "active": 75,
+          "revenue": 3000,
+          "variable_cost": 1000
+        },
+        {
+          "month": 2,
+          "active": 50,
+          "revenue": 2400,
+          "variable_cost": 900
+        },
+        {
+          "month": 3,
+          "active": 40,
+          "revenue": 2100,
+          "variable_cost": 900
+        }
+      ]
+    }
+  ]
+}
